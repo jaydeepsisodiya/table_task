@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        caption {
+            caption-side: bottom;
+            font-weight: bold;
+            margin: 2px;
+        }
+        table {
+            border-collapse: collapse;
+             border: 2px solid gray;
+             letter-spacing: 1px;
+        }
+        
+        tr,th,td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+        tfoot td {
+            text-align: right;
+        }
+        tbody > tr:nth-of-type(odd) {
+  background-color: rgb(218, 220, 224);
+}
+    </style>
+</head>
+<body>
+   <table>
+    <caption>Front-end web developer course 2021</caption>
+    <thead>
+        <tr>
+            <th>Person</th>
+            <th>Most interest in</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+        <td>Chris</td>
+        <td>HTML TABLE</td>
+        <td>22</td>
+        </tr>
+        <tr>
+        <td>Dennis</td>
+        <td>Web Accessibility</td>
+        <td>45</td>
+        </tr>
+        <tr>
+        <td>Sarah</td>
+        <td>Javascript Frameworks</td>
+        <td>29</td>
+         </tr>
+        <tr>
+        <td>karen</td>
+        <td>web Performance</td>
+        <td>36</td>
+         </tr>
+    </tbody>
+    <tfoot>
+    <tr>
+        <td scope="row" colspan="2">Average</td>
+        <td>33</td>
+    </tr>
+    </tfoot>
+   </table> 
+</body>
+</html>
